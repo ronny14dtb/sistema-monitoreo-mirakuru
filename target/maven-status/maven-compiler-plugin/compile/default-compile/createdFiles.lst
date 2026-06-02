@@ -1,0 +1,8 @@
+com\arrow\sistema\SistemaApplication.class
+com\arrow\sistema\infrastructure\adapter\AfectadoEntity.class
+com\arrow\sistema\domain\ports\AfectadoRepository.class
+com\arrow\sistema\infrastructure\adapter\AfectadoRepositoryAdapter.class
+com\arrow\sistema\infrastructure\adapter\AfectadoController.class
+com\arrow\sistema\application\usecases\GestionAfectadosUseCase.class
+com\arrow\sistema\domain\model\Afectado.class
+com\arrow\sistema\infrastructure\adapter\SpringDataAfectadoRepository.class
